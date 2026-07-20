@@ -1,4 +1,4 @@
-# GoIT: Homework 2
+## GoIT: Homework 2
 
 This repository contains my solutions for the second homework assignment, focusing on file management, data structure parsing, and basic CLI interactions.
 
