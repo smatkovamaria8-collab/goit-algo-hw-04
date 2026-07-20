@@ -33,7 +33,7 @@ def get_cats_info(path):
 
 print(get_cats_info('cats_info.txt'))
 
-#Exercise 3: I've tried ahahah
+#Exercise 3:
 
 import sys
 import colorama
